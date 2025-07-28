@@ -1,0 +1,118 @@
+==========================================
+SLURM_JOB_ID = 115900
+SLURM_NODELIST = gpunode01
+==========================================
+No devices were found
+✅ Extracted to: Birds
+  0%|          | 0/112 [00:00<?, ?it/s] 96%|█████████▌| 107/112 [00:02<00:00, 45.18it/s] 96%|█████████▌| 107/112 [00:19<00:00, 45.18it/s] 98%|█████████▊| 110/112 [00:31<00:00,  2.55it/s] 99%|█████████▉| 111/112 [00:38<00:00,  1.92it/s]100%|██████████| 112/112 [00:41<00:00,  2.67it/s]
+⏭️ Skipping already processed file: Slaty_Backed_Gull_0030_796003.jpg
+⏭️ Skipping already processed file: Western_Wood_Pewee_0007_97985.jpg
+⏭️ Skipping already processed file: Cape_May_Warbler_0004_162928.jpg
+⏭️ Skipping already processed file: White_Breasted_Kingfisher_0087_73264.jpg
+⏭️ Skipping already processed file: Song_Sparrow_0071_122446.jpg
+⏭️ Skipping already processed file: Evening_Grosbeak_0007_37312.jpg
+⏭️ Skipping already processed file: Summer_Tanager_0032_140425.jpg
+⏭️ Skipping already processed file: Brewer_Blackbird_0102_2620.jpg
+⏭️ Skipping already processed file: Laysan_Albatross_0004_930.jpg
+⏭️ Skipping already processed file: Cardinal_0089_18005.jpg
+⏭️ Skipping already processed file: Mourning_Warbler_0048_166596.jpg
+⏭️ Skipping already processed file: Black_Billed_Cuckoo_0093_795316.jpg
+⏭️ Skipping already processed file: Sage_Thrasher_0093_155501.jpg
+⏭️ Skipping already processed file: Sage_Thrasher_0079_155718.jpg
+⏭️ Skipping already processed file: Artic_Tern_0052_143244.jpg
+⏭️ Skipping already processed file: Vesper_Sparrow_0016_125615.jpg
+⏭️ Skipping already processed file: Mockingbird_0003_80833.jpg
+⏭️ Skipping already processed file: Tree_Sparrow_0053_122933.jpg
+⏭️ Skipping already processed file: Red_Winged_Blackbird_0079_4527.jpg
+⏭️ Skipping already processed file: Bobolink_0053_10166.jpg
+⏭️ Skipping already processed file: Bronzed_Cowbird_0026_796229.jpg
+⏭️ Skipping already processed file: House_Wren_0064_187489.jpg
+⏭️ Skipping already processed file: Black_Capped_Vireo_0014_797462.jpg
+⏭️ Skipping already processed file: Worm_Eating_Warbler_0035_795575.jpg
+⏭️ Skipping already processed file: Green_Jay_0047_65757.jpg
+⏭️ Skipping already processed file: Indigo_Bunting_0076_12950.jpg
+⏭️ Skipping already processed file: Magnolia_Warbler_0021_165919.jpg
+⏭️ Skipping already processed file: Dark_Eyed_Junco_0015_66576.jpg
+⏭️ Skipping already processed file: Red_Winged_Blackbird_0010_6386.jpg
+⏭️ Skipping already processed file: Herring_Gull_0075_48935.jpg
+⏭️ Skipping already processed file: Olive_Sided_Flycatcher_0075_30712.jpg
+⏭️ Skipping already processed file: Chestnut_Sided_Warbler_0030_163847.jpg
+⏭️ Skipping already processed file: Warbling_Vireo_0119_158819.jpg
+⏭️ Skipping already processed file: Baird_Sparrow_0016_794556.jpg
+⏭️ Skipping already processed file: Mourning_Warbler_0045_166575.jpg
+⏭️ Skipping already processed file: Palm_Warbler_0003_170474.jpg
+⏭️ Skipping already processed file: Tennessee_Warbler_0031_174802.jpg
+⏭️ Skipping already processed file: Baltimore_Oriole_0126_89651.jpg
+⏭️ Skipping already processed file: House_Wren_0071_187399.jpg
+⏭️ Skipping already processed file: Savannah_Sparrow_0029_119621.jpg
+⏭️ Skipping already processed file: Red_Faced_Cormorant_0065_796293.jpg
+⏭️ Skipping already processed file: Least_Auklet_0021_795127.jpg
+⏭️ Skipping already processed file: Gray_Kingbird_0049_795022.jpg
+⏭️ Skipping already processed file: Olive_Sided_Flycatcher_0001_30669.jpg
+⏭️ Skipping already processed file: Red_Cockaded_Woodpecker_0015_182459.jpg
+⏭️ Skipping already processed file: Orange_Crowned_Warbler_0049_167974.jpg
+⏭️ Skipping already processed file: Prothonotary_Warbler_0079_173899.jpg
+⏭️ Skipping already processed file: Whip_Poor_Will_0038_100443.jpg
+⏭️ Skipping already processed file: Belted_Kingfisher_0040_70432.jpg
+⏭️ Skipping already processed file: Black_Footed_Albatross_0003_796136.jpg
+⏭️ Skipping already processed file: Gadwall_0019_30984.jpg
+⏭️ Skipping already processed file: Green_Tailed_Towhee_0003_797414.jpg
+⏭️ Skipping already processed file: Swainson_Warbler_0056_794871.jpg
+⏭️ Skipping already processed file: Field_Sparrow_0055_113929.jpg
+⏭️ Skipping already processed file: Horned_Puffin_0079_100847.jpg
+⏭️ Skipping already processed file: Fish_Crow_0031_25909.jpg
+⏭️ Skipping already processed file: Green_Jay_0063_65925.jpg
+⏭️ Skipping already processed file: Belted_Kingfisher_0008_70668.jpg
+⏭️ Skipping already processed file: Tree_Swallow_0090_135325.jpg
+⏭️ Skipping already processed file: Pine_Warbler_0004_171215.jpg
+⏭️ Skipping already processed file: Acadian_Flycatcher_0009_29155.jpg
+⏭️ Skipping already processed file: Glaucous_Winged_Gull_0035_44576.jpg
+⏭️ Skipping already processed file: Common_Raven_0126_101459.jpg
+⏭️ Skipping already processed file: Dark_Eyed_Junco_0084_66455.jpg
+⏭️ Skipping already processed file: Ringed_Kingfisher_0051_72997.jpg
+⏭️ Skipping already processed file: Red_Cockaded_Woodpecker_0034_794720.jpg
+⏭️ Skipping already processed file: Fish_Crow_0070_25504.jpg
+⏭️ Skipping already processed file: Northern_Flicker_0057_28606.jpg
+⏭️ Skipping already processed file: Hooded_Warbler_0068_164872.jpg
+⏭️ Skipping already processed file: Orchard_Oriole_0042_91678.jpg
+⏭️ Skipping already processed file: Brown_Creeper_0104_24698.jpg
+⏭️ Skipping already processed file: Yellow_Billed_Cuckoo_0060_26686.jpg
+⏭️ Skipping already processed file: Western_Wood_Pewee_0040_795051.jpg
+⏭️ Skipping already processed file: Sayornis_0115_99335.jpg
+⏭️ Skipping already processed file: Western_Gull_0036_54329.jpg
+⏭️ Skipping already processed file: Red_Faced_Cormorant_0026_796289.jpg
+⏭️ Skipping already processed file: Hooded_Oriole_0127_90200.jpg
+⏭️ Skipping already processed file: Chestnut_Sided_Warbler_0069_163921.jpg
+⏭️ Skipping already processed file: Northern_Waterthrush_0076_176986.jpg
+⏭️ Skipping already processed file: Long_Tailed_Jaeger_0016_797084.jpg
+⏭️ Skipping already processed file: Cliff_Swallow_0108_133902.jpg
+⏭️ Skipping already processed file: Common_Yellowthroat_0104_190489.jpg
+⏭️ Skipping already processed file: Hooded_Merganser_0007_79157.jpg
+⏭️ Skipping already processed file: Horned_Grebe_0099_34989.jpg
+⏭️ Skipping already processed file: Ivory_Gull_0059_49662.jpg
+⏭️ Skipping already processed file: Florida_Jay_0080_64505.jpg
+⏭️ Skipping already processed file: Gray_Catbird_0105_20864.jpg
+⏭️ Skipping already processed file: Common_Raven_0029_102039.jpg
+⏭️ Skipping already processed file: Mallard_0119_76925.jpg
+⏭️ Skipping already processed file: Black_Footed_Albatross_0025_796057.jpg
+⏭️ Skipping already processed file: Red_Cockaded_Woodpecker_0051_182347.jpg
+⏭️ Skipping already processed file: Eastern_Towhee_0014_22367.jpg
+⏭️ Skipping already processed file: Red_Bellied_Woodpecker_0125_180780.jpg
+⏭️ Skipping already processed file: House_Wren_0098_187368.jpg
+⏭️ Skipping already processed file: Loggerhead_Shrike_0116_105286.jpg
+⏭️ Skipping already processed file: Tennessee_Warbler_0034_174854.jpg
+⏭️ Skipping already processed file: Mockingbird_0059_82126.jpg
+⏭️ Skipping already processed file: Red_Faced_Cormorant_0053_796331.jpg
+⏭️ Skipping already processed file: Mangrove_Cuckoo_0021_794602.jpg
+⏭️ Skipping already processed file: Rose_Breasted_Grosbeak_0059_39045.jpg
+⏭️ Skipping already processed file: Scissor_Tailed_Flycatcher_0058_41948.jpg
+⏭️ Skipping already processed file: Black_And_White_Warbler_0071_160308.jpg
+⏭️ Skipping already processed file: Shiny_Cowbird_0005_796873.jpg
+⏭️ Skipping already processed file: Rose_Breasted_Grosbeak_0052_39044.jpg
+⏭️ Skipping already processed file: Field_Sparrow_0118_113416.jpg
+✅ Saved results for Groove_Billed_Ani_0019_1585.jpg
+✅ Saved results for White_Pelican_0026_95832.jpg
+✅ Saved results for Glaucous_Winged_Gull_0022_44733.jpg
+✅ Saved results for Savannah_Sparrow_0095_119670.jpg
+✅ Saved results for Common_Yellowthroat_0093_190609.jpg
+✅ Saved results for Gray_Crowned_Rosy_Finch_0074_27156.jpg

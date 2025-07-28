@@ -1,0 +1,1112 @@
+{
+  "Slaty_Backed_Gull_0030_796003.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Wings  \n- Tail feathers  \n- Beak  \n- Legs  \n- Feet  \n- Water  \n- Waves  \n- Sand  \n- Reflection  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 12.74163258815133\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.799067079639325\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.555915204825789\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 14.261651594070726\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.986399683492158\n  }\n]\n",
+      "output": "bird"
+    }
+  },
+  "Western_Wood_Pewee_0007_97985.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nPost  \nFeathers  \nBeak  \nEye  \nClaws  \nBackground  \nGreenery  \nWood  \nTexture"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.576728953594738\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.13805289928996\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.494092926879311\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.866380961672162\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.603759102370852\n  }\n]\n",
+      "output": "bird  \nwood post  \ngreen background  \nfeathers  \nbeak  \neye  \nlegs  \ntail  \nwing  "
+    }
+  },
+  "Cape_May_Warbler_0004_162928.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nHand  \nThumb  \nFingers  \nPlaid shirt  \nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 9.696008862304893\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.672017486394752\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.807260765250383\n  }\n]\n",
+      "output": "hands\nbird\nplaid shirt"
+    }
+  },
+  "White_Breasted_Kingfisher_0087_73264.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbeak  \nfeathers  \neye  \nlegs  \nclaws  \nbranch  \nrope  \nbackground  \nsky  \nvegetation  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 12.085011867676375\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.733670070071557\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.423415950971869\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.859124646799064\n  }\n]\n",
+      "output": "bird  \nbeak  \nfeathers  \neye  \nlegs  \nbranch  \nleaves  \nsky  "
+    }
+  },
+  "Song_Sparrow_0071_122446.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbeak  \neyes  \nfeathers  \nwings  \nlegs  \nfeet  \nwood  \ntree trunk  \nhole  \nbackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 12.47821339591589\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.997779770888519\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.207909451659841\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.705473643234091\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.635944766908626\n  }\n]\n",
+      "output": "bird\nbeak\nfeathers\neye\nwing\ntail\nrock\ntree bark\nbackground\nlight\nshadow"
+    }
+  },
+  "Evening_Grosbeak_0007_37312.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "1. Bird\n2. Beak\n3. Eye\n4. Feather\n5. Wing\n6. Tail\n7. Branch\n8. Needle-like leaves\n9. Background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.792803082489954\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.828404562859227\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.027273029706036\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.176908565125181\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.4955404270234\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeathers  \nwing  \ntail  \nbranch  \npine needles  "
+    }
+  },
+  "Summer_Tanager_0032_140425.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Branch\n- Leaves\n- Red Plumage\n- Yellow Beak\n- Green Background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.175655085981068\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.26227727857042\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.623060949966238\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.678619514200484\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.198553641053643\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaf  \ngrass  \nsky  "
+    }
+  },
+  "Brewer_Blackbird_0102_2620.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nGrass  \nFlowers  \nLeaves  \nGround  \nBeak  \nFeathers  \nLegs  \nEye  \nTail  \nWatermark"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.474774749127207\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.653507376972847\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.065647510454827\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.212364261620632\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.3602864946878\n  }\n]\n",
+      "output": "bird  \ngrass  \nflowers  "
+    }
+  },
+  "Laysan_Albatross_0004_930.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nGrass  \nLeaves  \nShrubbery  \nGround  \nBeak  \nFeathers  \nEye  \nShadow  \nSunlight"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 10.204732874130247\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.340500161072367\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.628129775806581\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.831739663510076\n  }\n]\n",
+      "output": "bird\nleaves\ngrass\nground"
+    }
+  },
+  "Cardinal_0089_18005.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Cardinal bird  \n- Branches  \n- Snowfall  \n- Background (foggy/blurry)  \n- Frame (white border)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.699718189856\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.365447619232429\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.414895072553396\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.025715591421775\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.43276702070702\n  }\n]\n",
+      "output": "bird\nbranch\nleaf\nsnow\ntree"
+    }
+  },
+  "Mourning_Warbler_0048_166596.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Head  \n- Neck  \n- Chest  \n- Wings  \n- Tail  \n- Feet  \n- Branch  \n- Leaves  \n- Background  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.381229691538024\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.012293229284086\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.637885789389042\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.134776686542219\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.326393274858715\n  }\n]\n",
+      "output": "bird\neye\nbeak\nfeathers\nbranch\nleaf\nwing\ntail\ntree\nbackground"
+    }
+  },
+  "Black_Billed_Cuckoo_0093_795316.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Beak\nEye\nFeathers\nWing\nLeg\nClaw\nTail\nbranch\nleaf"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.855154921292975\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.992815199444637\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.23160939236456\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.855627135786893\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.825595163648998\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeather  \nwing  \ntail  \nbranch  \nleaf  "
+    }
+  },
+  "Sage_Thrasher_0093_155501.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nfeathers\nbeak\neye\nlegs\nplant\nsignatures"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 10.637881628644202\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.096780139902972\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.605026074883522\n  }\n]\n",
+      "output": "bird  \ngrass  \nplant  \nstem  \nfeather  \neye  \nbeak  "
+    }
+  },
+  "Sage_Thrasher_0079_155718.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nTree branches  \nBackground foliage"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.352164549088588\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.596440131077914\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.28247744744787\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.755007982786964\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.573965525761514\n  }\n]\n",
+      "output": "bird  \nbranch  \ntree  \nfeathers  \neye  \nbeak  \nlegs  \nfoot  \nbackground foliage  "
+    }
+  },
+  "Artic_Tern_0052_143244.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nRed beak  \nBlack head  \nGray body  \nRed legs  \nGreen grass  \nCobblestone ground  \nChicken wire mesh"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.790476318132272\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.841220634339205\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.287875208377471\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.645875847858145\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.605842390062033\n  }\n]\n",
+      "output": "bird  \nbeak  \nfeathers  \nlegs  \nground  \ngrass  \nfence  \nstones  "
+    }
+  },
+  "Vesper_Sparrow_0016_125615.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  \nBackground (out of focus)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 10.409552294700323\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.78371172180739\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.657361198118762\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaf  "
+    }
+  },
+  "Mockingbird_0003_80833.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Wing  \n- Tail feathers  \n- Legs  \n- Feet  \n- Branch  \n- Background (blurred)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 8.824390264038717\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.659662025291802\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.04761624726464\n  }\n]\n",
+      "output": "bird  \nbranch  \nfeathers  \nbeak  \neye  \nlegs  \nfoot  \nbackground vegetation  "
+    }
+  },
+  "Tree_Sparrow_0053_122933.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Feather  \n- Wing  \n- Tail  \n- Branch  \n- Claw  \n- Background  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 10.13665861568126\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.429458131296471\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.75987955246345\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.647245145393342\n  }\n]\n",
+      "output": "bird\nbranch\nfeathers\nbeak\neye\nlegs\nclaws"
+    }
+  },
+  "Red_Winged_Blackbird_0079_4527.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Wing\n- Tail feathers\n- Beak\n- Eye\n- Branch\n- Sky"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.8530333709089\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.60545641494541\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.654360624592938\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.182158124449451\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.040208073786973\n  }\n]\n",
+      "output": "bird  \nbranch  \nsky  "
+    }
+  },
+  "Bobolink_0053_10166.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nGrass  \nFlowers  \nStem  \nFeathers  \nBeak  \nTail  \nWings  \nLegs  \nEye  \nSky  \nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 9.408228734619493\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.928828600766309\n  }\n]\n",
+      "output": "bird\ngrass\nflowers"
+    }
+  },
+  "Bronzed_Cowbird_0026_796229.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \ngrass  \nbeak  \neye  \nfeathers  \nlegs  \ntail  \nwing  \nground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.407730031685414\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 9.47599648589804\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.249504125459369\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.305295974849852\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 16.059037744762474\n  }\n]\n",
+      "output": "bird\ngrass\nboxes\nnumbers"
+    }
+  },
+  "House_Wren_0064_187489.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Tail feathers  \n- Wing  \n- Beak  \n- Eye  \n- Feet  \n- Wooden surface  \n- Green leaf  \n- Reddish leaf  \n- Background foliage  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 10.291286148749156\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.296013735716262\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.821495591350434\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.928831883572037\n  }\n]\n",
+      "output": "bird\nleaf\nbranch\nwooden ledge\ngreenery"
+    }
+  },
+  "Black_Capped_Vireo_0014_797462.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Tree branches\n- Small bird\n- Leaves\n- Greenery in the background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.546492776023712\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.60731363752906\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.392196749854183\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.51413070005081\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.294352442639525\n  }\n]\n",
+      "output": "bird  \nbeak  \nfeathers  \nantenna  \nbranch  \nleaves  "
+    }
+  },
+  "Worm_Eating_Warbler_0035_795575.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbeak  \neye  \nfeathers  \nwing  \ntail  \nground  \nmoss  \nleaves  \nbackground  \nsignature"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 12.723707884125842\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.675514178184594\n  }\n]\n",
+      "output": "bird\nlichen\nmoss"
+    }
+  },
+  "Green_Jay_0047_65757.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  \nBackground  \nWatermark (impressionspics.com)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.300173492349774\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.392787325425722\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.82717826186891\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.36175656028238\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.84761837863987\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeather  \nwing  \ntail  \nbranch  \ntree  \nwatermark  "
+    }
+  },
+  "Indigo_Bunting_0076_12950.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nfeeder  \npole  \nperch  \nbackground  \nbeak  \nwing  \ntail  \nfeathers  \nlegs  \nhooks  \nmetal bars  \nlogo  \ntext"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.212852476896877\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.562089217535316\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.908478772529492\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.975165178567227\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.188233068836876\n  }\n]\n",
+      "output": "bird\nfeet\nbeak\nfeathers\neye\ntail\nwing\npipe\npost\nbolt\nnut\nstem\nleaf\nbackground"
+    }
+  },
+  "Magnolia_Warbler_0021_165919.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.746949684736185\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.091156317781351\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.473007757581854\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.516745985521663\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.175764940110998\n  }\n]\n",
+      "output": "bird\nbranch\nleaves\nsky\nbeak\neye\nfeathers\nwing\ntail"
+    }
+  },
+  "Dark_Eyed_Junco_0015_66576.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nWooden surface  \nFeathers  \nTalons  \nBeak  \nEye  \nLeaves  \nDebris  \nShadow"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.10043431581961\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.037616609113948\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.321351988523256\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.46846782278696\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.63013993427512\n  }\n]\n",
+      "output": "bird\nbeak\nfeathers\neye\nwing\ntail\nwood\nleaf\ngravel\nshadow"
+    }
+  },
+  "Red_Winged_Blackbird_0010_6386.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nEye  \nWing  \nFeathers  \nBranch  \nSky  \nClaws  \nTail feathers  \nRed and yellow patch"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.70449159918779\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.79770090259327\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.064909874038811\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.263928270999259\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 15.084885949516725\n  }\n]\n",
+      "output": "bird  \nsky  \nbranches  \nbeak  \nfeathers  \neye  "
+    }
+  },
+  "Herring_Gull_0075_48935.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nWings  \nFeathers  \nBeak  \nLegs  \nClaws  \nSky  \nClouds  \nBorder  \nFrame"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 10.546309068470773\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.353752888236572\n  }\n]\n",
+      "output": "bird\nsky"
+    }
+  },
+  "Olive_Sided_Flycatcher_0075_30712.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "sky\nbird\nbeak\nhead\nwing\ntail\nfeathers\nbranch"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.830606933705164\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.634957257847969\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.642441258531022\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.760728332528224\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.357616084837606\n  }\n]\n",
+      "output": "bird\nbranch\nsky"
+    }
+  },
+  "Chestnut_Sided_Warbler_0030_163847.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird\nBranch\nWing\nFeathers\nEye\nBeak\nClaws\nFeet\nTail\nBody\nBackground\nWater drops"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 13.096122339646778\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 13.288697480041495\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.471753326849592\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.876561436049649\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.346321951801293\n  }\n]\n",
+      "output": "bird\nwing\nfeathers\nbeak\neye\nhead\nfeet\nbranch\nbackground\nclaws\nstripes\nyellow patch"
+    }
+  },
+  "Warbling_Vireo_0119_158819.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nbranch\nbranch\nbranch\nbranch\nbranch\nbranch\nbranch\nleaves\nleaves\nleaves\nleaves\nleaves\nleaves\nleaves\nleaves\nleaves\nleaves\nleaves\nleaves\nsky\ntext"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.86668887094423\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.000948388850997\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.71303539728351\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.763531759897425\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.266528614661983\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaves  \nsky  \nfeathers  \nbeak  \neye  \nlegs  \ntail  \nwing  "
+    }
+  },
+  "Baird_Sparrow_0016_794556.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \ngrass  \nplant  \nbackground  \nfeathers  \nbeak  \neye  \nwing  \ntail  \nlegs  \nflowers  \nstem  \nleaves  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.214055328552536\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.745165706108292\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.405054137248662\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.741870122347118\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.850402653663554\n  }\n]\n",
+      "output": "bird\ngrass\nleaves"
+    }
+  },
+  "Mourning_Warbler_0045_166575.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  \nWater droplets  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.585722709935595\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 9.699452840266787\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.698438981377704\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.475077051689897\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.712652076942549\n  }\n]\n",
+      "output": "bird\nleaves\ntree branch\nblossoms"
+    }
+  },
+  "Palm_Warbler_0003_170474.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  \nSky  \nBud  \nText (right bottom)  \nTree trunk  \nMoss/Plant (nest-like structure)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.912740153814376\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.075435779779887\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.598002971356735\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.608922360319053\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.617601661418542\n  }\n]\n",
+      "output": "bird\ntree branch\nleaf\nsky"
+    }
+  },
+  "Tennessee_Warbler_0031_174802.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranch  \nLeaves  \nSky  \nTwig  \nFeathers  \nBeak  \nEyes  \nClaws  \nBud"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.880849065087048\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.891347340376118\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.962186967319926\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.348254103601814\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.199513773350562\n  }\n]\n",
+      "output": "bird\neye\nbeak\nfeathers\nwing\ntail\nlegs\nfeet\ntree\nbranch\nleaves"
+    }
+  },
+  "Baltimore_Oriole_0126_89651.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Branch\n- Feathers\n- Beak\n- Eye\n- Wings\n- Tail\n- Background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 12.259796411701947\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.16676210114905\n  }\n]\n",
+      "output": "bird\nbranch\ntree\nleaves"
+    }
+  },
+  "House_Wren_0071_187399.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Branch  \n- Bark  \n- Flowers  \n- Background foliage  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 10.00421286012402\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.337092790950035\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.573557259469023\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.711730006580302\n  }\n]\n",
+      "output": "bird  \nbranch  \nblossom  \ntree  \n.curve  "
+    }
+  },
+  "Savannah_Sparrow_0029_119621.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "1. Bird\n2. Wooden post\n3. Background (out of focus)"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 9.742999348139504\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 15.607300375232036\n  }\n]\n",
+      "output": "bird  \nwood  \nsky  "
+    }
+  },
+  "Red_Faced_Cormorant_0065_796293.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird\nFeathers\nBeak\nEye\nBody\nGliding\nWater"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.981243938138048\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.526547808157218\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.827601282388677\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.455007992352773\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.058416163102729\n  }\n]\n",
+      "output": "bird\nwater\nwing\nbeak\nfeathers"
+    }
+  },
+  "Least_Auklet_0021_795127.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Rock\n- Furrowed textures\n- Beak\n- Eye\n- Feet\n- Feather patterns"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.759604404435903\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.959675176672121\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.699493633775834\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 14.130547085718899\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.209954407288219\n  }\n]\n",
+      "output": "bird  \nrock  \nbeak  \nfeathers  \neye  \nwing  \nfoot  "
+    }
+  },
+  "Gray_Kingbird_0049_795022.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nEye  \nWing  \nTail  \nFeather  \nBranch  \nGreen background  \nLeaves  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 8.611916272925432\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 9.351966662255428\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 9.6997123562523\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.715385289472318\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.32597051196586\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeathers  \nwing  \ntail  \nlegs  \nbranch  \nleaves  "
+    }
+  },
+  "Olive_Sided_Flycatcher_0001_30669.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nbranch\nbackground\nfeathers\nbeak\neye\nlegs\ntail\nfeet\nwing\ntree\nsky\n"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.064055210072413\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.934923193023382\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.076576812403097\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.870516416401376\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.004490155355317\n  }\n]\n",
+      "output": "bird  \nbranch  \ntree bark  \nleaves  "
+    }
+  },
+  "Red_Cockaded_Woodpecker_0015_182459.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Tree trunk  \nWoodpecker  \nBeak  \nFeathers  \nClaws  \nEye  \nBackground blur  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.286072091836543\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.016401607443157\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.576776824171267\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.382735784673255\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 15.09722378925824\n  }\n]\n",
+      "output": "tree trunk  \nwoodpecker  \nfeathers  \nbeak  \neye  \nsky  \nbark  \nbranch  \nleaf  \nbackground vegetation  "
+    }
+  },
+  "Orange_Crowned_Warbler_0049_167974.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbeak  \neye  \nfeathers  \nwing  \ntail  \nbranch  \nleaves  \nbackground foliage  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.62218041339282\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 9.97217855500696\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.300351072663542\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.707392768346978\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.285828078181538\n  }\n]\n",
+      "output": "bird  \nleaf  \nbranch  \nbeak  \neye  \nfeather  "
+    }
+  },
+  "Prothonotary_Warbler_0079_173899.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "tree trunk  \ngreen leaves  \nyellow-throated warbler  \nsmall branch  \ngreen foliage  \npatch of grey tree bark  \nTwig with buds  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 9.94308753684998\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.42513347472714\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.949350858631401\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.70580716077384\n  }\n]\n",
+      "output": "bird  \ntree branch  \ntree trunk  \nleaves  "
+    }
+  },
+  "Whip_Poor_Will_0038_100443.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Branch\n- Tree trunk\n- Leaves\n- Background foliage"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.570839111359845\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.446164833534029\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.751031689679543\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.67050126701311\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.911922855283017\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaves  \ntree  \nfeathers  "
+    }
+  },
+  "Belted_Kingfisher_0040_70432.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nbranch\nleaves\nbackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 12.055523896988781\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.27000183807133\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.399114631640703\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.066180706305985\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.357426831181796\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaves  "
+    }
+  },
+  "Black_Footed_Albatross_0003_796136.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nWings  \nFeathers  \nBeak  \nOcean  \nWater  \nRipples"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.804342419181177\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.484787052832313\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.827041801789207\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.240608781109604\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.666600725832891\n  }\n]\n",
+      "output": "bird\nwater"
+    }
+  },
+  "Gadwall_0019_30984.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Duck\n- Water\n- Ripples\n- Tail feathers\n- Beak\n- Eyes\n- Wings\n- Reflection"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 11.9944010742215\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.293501655278959\n  }\n]\n",
+      "output": "duck\nwater\nripples"
+    }
+  },
+  "Green_Tailed_Towhee_0003_797414.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nRock  \nFeathers  \nBeak  \nLegs  \nTail  \nEye  \nWing  \nBackground  \nOrange patch on head  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.383013394181544\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.392894304847363\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.17943413133718\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.996215315346\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.374868455855186\n  }\n]\n",
+      "output": "bird  \nrock  \nfeathers  \nbeak  \neye  \nlegs  \ntail  \nbackground  \nsand  \nsky"
+    }
+  },
+  "Swainson_Warbler_0056_794871.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Wing  \n- Tail  \n- Feet  \n- Branch  \n- Background (greenery)  \n- Text (\"\u00a9 Jim Burns\")  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.968450491259567\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.576407110683995\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.849157549817178\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.830126890886875\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.016939225269743\n  }\n]\n",
+      "output": "bird, tree branch, green background"
+    }
+  },
+  "Field_Sparrow_0055_113929.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nwings  \nfeathers  \nbeak  \neyes  \nlegs  \nfeet  \nbranch  \nbackground vegetation  \ntext \"Property of Tinyfishy\"  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.11398042620106\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.01648731352942\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.671570516729494\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.763277358259755\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.451663687399726\n  }\n]\n",
+      "output": "bird\ntree branch\nfeather\neye\nbeak\nleg\nfoot\nstem\nleaf\nbackground vegetation"
+    }
+  },
+  "Horned_Puffin_0079_100847.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": null
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 1,\n    \"score\": 12.84335952699399\n  }\n]\n",
+      "output": "puffin  \nrock  \nfeathers  \nbeak  \neye  \nfoot  \nwing  "
+    }
+  },
+  "Fish_Crow_0031_25909.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nWooden post  \nMetal clamps  \nWires  \nBlue sky  \nFeathers  \nBeak  \nPaws  \nClaws"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.246310718372486\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.335263785961203\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.941925850506728\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.55658703935272\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.638181923450361\n  }\n]\n",
+      "output": "crow\npole\nwire\nhardware"
+    }
+  },
+  "Green_Jay_0063_65925.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Yellow feathers  \n- Blue feathers  \n- Green feather  \n- Black beak  \n- Branches  \n- Tree  \n- Leaves  \n- Background vegetation  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 10.778914253660368\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.188702607110937\n  }\n]\n",
+      "output": "bird  \ntree branch  \nleaves  \nbuds  "
+    }
+  },
+  "Belted_Kingfisher_0008_70668.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Beak\n- Eyes\n- Feathers\n- Wings\n- Tail\n- Feet\n- Tree stump"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 12.339651380711086\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.457457115547248\n  }\n]\n",
+      "output": "bird  \ntree stump  \nsky  "
+    }
+  },
+  "Tree_Swallow_0090_135325.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Beak\n- Eye\n- Wing\n- Tail feathers\n- Feet\n- Wooden post\n- Background foliage"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.500592003205341\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.75979577595399\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.15827663241496\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.438059296021164\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.777065637674331\n  }\n]\n",
+      "output": "bird  \nfeathers  \nbeak  \neyes  \nwooden post  \ngreenery  \nbackground foliage  "
+    }
+  },
+  "Pine_Warbler_0004_171215.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbeak  \neye  \nfeathers  \nwing  \ntail  \nbranch  \ntext \"John C Kendall\"  \ntext \"4/2008\"  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.340765985740365\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.483952460254958\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.80602499433006\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.108593789998562\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 15.223481676221983\n  }\n]\n",
+      "output": "bird  \nbranch  \nfeathers  \nbeak  \neye  \ntail  \nfoot  \nclaw  "
+    }
+  },
+  "Acadian_Flycatcher_0009_29155.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Branch  \n- Background foliage  \n- Bird's beak  \n- Bird's eye  \n- Bird's wing  \n- Bird's tail  \n- Bird's feet  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 9.88753289225757\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.777728520313584\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.869729370459659\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaf  \ntree  \nsky  \nbackground foliage  "
+    }
+  },
+  "Glaucous_Winged_Gull_0035_44576.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Wings  \n- Tail feathers  \n- Legs  \n- Feet  \n- Beak  \n- Eye  \n- Water (background)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.518963913618638\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.605701709248198\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.383811427983712\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.43016042456155\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.690271498434775\n  }\n]\n",
+      "output": "bird\nwater\nwing\nfeather\nbeak\neye\nleg\nfoot\ntail"
+    }
+  },
+  "Common_Raven_0126_101459.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nEye  \nFeathers  \nWing  \nTail  \nLegs  \nClaws  \nPerch  \nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.002698978554708\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.150054723787855\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.426477599629958\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.802655493535493\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 15.528635543045096\n  }\n]\n",
+      "output": "bird  \nfeather  \nwing  \nbeak  \neye  \nclaw  \nbranch"
+    }
+  },
+  "Dark_Eyed_Junco_0084_66455.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Wing  \n- Tail feathers  \n- Branch  \n- Background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.265489064111998\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.860651239709863\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.301662136127284\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.595129026670659\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 15.437200292290788\n  }\n]\n",
+      "output": "bird  \nbranch  \nfeathers  \nbeak  \neye  \ntail  \nwing  "
+    }
+  },
+  "Ringed_Kingfisher_0051_72997.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  \nBackground foliage  \nSky (partially visible)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 9.418634822833763\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 11.545658957488795\n  }\n]\n",
+      "output": "bird  \ntree  \nleaves  \nbranch  "
+    }
+  },
+  "Red_Cockaded_Woodpecker_0034_794720.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Tree bark  \nBird  \nBranch  \nLeaves  \nSky  \nFeathers  \nBeak  \nEye  \nTail feathers  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.977093185925309\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.301120205466482\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.34553285722591\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.56525265619925\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.890219336736974\n  }\n]\n",
+      "output": "woodpecker  \ntree trunk  \ntree branches  \nleaves  "
+    }
+  },
+  "Fish_Crow_0070_25504.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Crow  \nBird's eye  \nBeak  \nFeathers  \nWings  \nTail  \nLegs  \nTree branches  \nLeaves  \nBackground foliage"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.687461205201835\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.862107218237462\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.631778046714636\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.685408420711076\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.192904069595262\n  }\n]\n",
+      "output": "bird\nbranch\nleaf\ntree bark\nsky\nbeak\neye\nwing\ntail\nfoot\nfeathers\ngreen box\nnumbers"
+    }
+  },
+  "Northern_Flicker_0057_28606.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nbranch\nbackground\nfeathers\nbeak\neye\nclaws\nfoot\nwing\ntail feathers\nhead\nbody\npatch\nmarkings\npattern\nperch\nnature"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.817158892028598\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.274149542871328\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.393303685590169\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.263741779660686\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.218079102980376\n  }\n]\n",
+      "output": "bird  \ntree branch  \nfeathers  \nbeak  \neye  \nfoot  \nclaw  \nbackground foliage  "
+    }
+  },
+  "Hooded_Warbler_0068_164872.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbranch  \nleaves  \nbackground foliage  \nbeak  \neye  \nfeathers  \nlegs  \ntail feathers  \nsignature"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.043009905475442\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.389509178146257\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.444948242235107\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.9894388916629\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.833862108344862\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaf  \ngrass  \nmoth  "
+    }
+  },
+  "Orchard_Oriole_0042_91678.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\norange slice\norange slice\norange slice\nwooden perch\nmetal support\nbush\nhouse wall"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.56434223358467\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.744112238392725\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.91351907290682\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.146092907757058\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.35173703573032\n  }\n]\n",
+      "output": "bird  \norange  \nwooden post  \nscrew  \ntree  \nhouse  \nsky  \nfeeder  \nhook  "
+    }
+  },
+  "Brown_Creeper_0104_24698.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Tree trunk  \n- Bark  \n- Branch  \n- Feathers  \n- Beak  \n- Eye  \n- Sky (background)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 12.132986636854596\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.234884657904033\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.256947698194189\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.327997300815618\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.565714260662581\n  }\n]\n",
+      "output": "bird  \ntree bark  \nsky  "
+    }
+  },
+  "Yellow_Billed_Cuckoo_0060_26686.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  \nSky  \nFeathers  \nBeak  \nEyes  \nClaws  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.793111638704644\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.81277303322431\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.207233326051805\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.486819941166956\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.898671143225684\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeathers  \ntail feathers  \nbranch  \nleaves  "
+    }
+  },
+  "Western_Wood_Pewee_0040_795051.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird\nBeak\nEyes\nFeathers\nBranch\nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.544990142861437\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.208761951674079\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.326051354696201\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.092025593288673\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.799622234749311\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeather  \nwing  \ntail  \nbranch  \nsky  "
+    }
+  },
+  "Sayornis_0115_99335.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranch  \nSky"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 11.404849020848534\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.224178137428055\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.99990584569777\n  }\n]\n",
+      "output": "bird  \nbranch  \nsky  "
+    }
+  },
+  "Western_Gull_0036_54329.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": null
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.29595699090246\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.45933182731716\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.692400720620025\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.792782656777227\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.233618976710183\n  }\n]\n",
+      "output": "car  \ncar  \ncar  \ncar  \ncar  \ncar  \nseagull  \nFedEx truck  \ngas station  \nsign  \nbuilding  \nroad  \nsky  \npole  \nmirror  \ntire  \nlicense plate  \nwater  \nboat  \ndock  \nclouds  "
+    }
+  },
+  "Red_Faced_Cormorant_0026_796289.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nWing  \nFeather  \nTail  \nBody  \nBeak  \nEye  \nSky  \nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.306156660272844\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.76508214005018\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.536951150089774\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.669723638077507\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.728521215590119\n  }\n]\n",
+      "output": "bird\nclouds\nbeak\neye\nfeathers\nwing\ntail\nfoot"
+    }
+  },
+  "Hooded_Oriole_0127_90200.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Head  \n- Neck  \n- Wings  \n- Tail feathers  \n- Feet  \n- Branch  \n- Background foliage  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.303547752841673\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.37815886735531\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.579469365953106\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.130566306403132\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.074110797418264\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaves  \nbeak  \neye  \nfeathers  \nbackground foliage  "
+    }
+  },
+  "Chestnut_Sided_Warbler_0069_163921.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nEye  \nFeathers  \nBranch  \nLeaves  \nBackground  \nCopyright Text  \nLogo (spiral)  \nFoot  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.518246563340096\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.842202209177028\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.948721978737847\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.0220797150887\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.665020785592349\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeather  \nwing  \ntail  \nbranch  \nleaf  "
+    }
+  },
+  "Northern_Waterthrush_0076_176986.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranch  \nBranch  \nBranch  \nBranch  \nLeaf  \nLeaf  \nLeaf  \nLeaf  \nLeaf  \nLeaf  \nLeaf  \nLeaf  \nBlurred background  \nBlurred background  \nBlurred background  \nBlurred background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.423370153910852\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.887404175082509\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.173125624890211\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.11033429041525\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.334111486008192\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaf  "
+    }
+  },
+  "Long_Tailed_Jaeger_0016_797084.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbeak  \neye  \nfeathers  \ntail  \nlegs  \ngrass  \nground  \nflowers  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.16263616567683\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.562239134458771\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.823231670780567\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.931452419897711\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.784160019810122\n  }\n]\n",
+      "output": "bird, grass, flower, soil"
+    }
+  },
+  "Cliff_Swallow_0108_133902.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Wing  \n- Tail feathers  \n- Branch  \n- Sky  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 11.459926826523716\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.370877332394546\n  }\n]\n",
+      "output": "bird\nbranch\nsky"
+    }
+  },
+  "Common_Yellowthroat_0104_190489.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nEye  \nFeathers  \nWing  \nTail  \nLegs  \nClaws  \nBranch  \nBackground vegetation  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.414625923926554\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.000035068929876\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.174222112365356\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.362563810705883\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.447551484949527\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeather  \nbranch  \nleaf  \nstem  "
+    }
+  },
+  "Hooded_Merganser_0007_79157.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Duck\n- Water\n- Reflection of duck\n- Ripples in water"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 10.107595534205615\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.63559997149012\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.032167988157173\n  }\n]\n",
+      "output": "duck\nbeak\neye\nwater\nfeathers"
+    }
+  },
+  "Horned_Grebe_0099_34989.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nwater\nfeathers\nbeak\neye\nneck\nbody\nlegs\nreflection"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 10.52021438237239\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.11133859046387\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.584853360980727\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.16395665552589\n  }\n]\n",
+      "output": "bird\nwater\nbeak"
+    }
+  },
+  "Ivory_Gull_0059_49662.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Dead bird  \n- Pebbles  \n- Ground  \n- Concrete block  \n- Background structure  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 9.815585463438252\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.094045685965796\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.623741719990813\n  }\n]\n",
+      "output": "bird  \nfeathers  \nbeak  \nlegs  \nground  \nstones  \nrock  \nfeathered wing  \nsand  \nwater  \nshadow  "
+    }
+  },
+  "Florida_Jay_0080_64505.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Branch\n- Green grass\n- Background\n- Photographer's watermark\n- Date"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.772018819014658\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.552927051263453\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.007676196295863\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.290247995665368\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.294995198798759\n  }\n]\n",
+      "output": "bird  \nbranch  \ngrass  \nfeathers  \nbeak  \ntail  \neye  \nwing  \nfoot  "
+    }
+  },
+  "Gray_Catbird_0105_20864.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranch  \nLeaves  \nSky  \nTree  \nFeathers  \nBeak  \nEye  \nTail  \nLegs  \nClaws  \nBark  \nTwigs  \nBackground foliage  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.853057376330675\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.936535307143902\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.048402371161824\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.29168460180355\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.943619187657248\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaf  \nsky  \ntree bark  "
+    }
+  },
+  "Common_Raven_0029_102039.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Blue sky  \n- Power lines  \n- Signature (Jon Isacoff)  \n- Copyright symbol (\u00a9)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 8.985205944450634\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.516980411042606\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.335467962962099\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.392164930687724\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.836927019846701\n  }\n]\n",
+      "output": "bird\nwires\nsky"
+    }
+  },
+  "Mallard_0119_76925.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "duck  \nbeak  \neye  \nfeathers  \nlegs  \nground  \ntail feathers  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.645123878763343\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.68382413480344\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.748350653165682\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.733833044724069\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 15.180674577553711\n  }\n]\n",
+      "output": "duck\nbeak\nfeathers\nlegs\nground\ntail"
+    }
+  },
+  "Black_Footed_Albatross_0025_796057.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \ngrass  \nbackground  \nbeak  \neye  \nfeathers  \nlegs  \nnesting material  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 8.531925711753473\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 9.242877099872842\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 9.488320537264496\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.746857932436086\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.5352997604977\n  }\n]\n",
+      "output": "bird\nbeak\neye\nfeathers\ngrass\nbackground vegetation"
+    }
+  },
+  "Red_Cockaded_Woodpecker_0051_182347.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Tree bark  \nBird  \nBeak  \nEye  \nFeathers  \nTail feathers  \nBackground (blue and green)  \nText: \"(C) Reinhard G\"  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 10.126133075363532\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.39984740500327\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.965998382728369\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.686940116123889\n  }\n]\n",
+      "output": "bird  \ntree trunk  \nfeather  \nbeak  \neye  \nwing  \nfoot  \nbackground blur  \n"
+    }
+  },
+  "Eastern_Towhee_0014_22367.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nWing  \nTail  \nBeak  \nFeathers  \nBranch  \nLeaves  \nBackground foliage"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.638379886872672\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.028168753916123\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.384532403624023\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.934461828166171\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.036440768146885\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaves  \nsky  "
+    }
+  },
+  "Red_Bellied_Woodpecker_0125_180780.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Head  \n- Neck  \n- Chest  \n- Wings  \n- Tail feathers  \n- Branch  \n- Pine needles  \n- Background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 12.258183375876978\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.337668145414073\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.032327888834859\n  }\n]\n",
+      "output": "bird  \ntree branch  \npine needles  \nsky  "
+    }
+  },
+  "House_Wren_0098_187368.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranches  \nLeaves  \nBackground foliage  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.554647887428256\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.011878731127647\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.507230902329425\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.790760310247851\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.190059278042089\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaf  "
+    }
+  },
+  "Loggerhead_Shrike_0116_105286.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbeak  \neye  \nfeather  \nwing  \ntail  \nfoot  \nmetal surface  \nbackground (green)  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.077928977599667\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.013593852042277\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.931837929123605\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.142560069900995\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.359070651044675\n  }\n]\n",
+      "output": "bird  \nbeak  \neye  \nfeather  \nwing  \ntail  \nmetal surface  \ngrass  \nsky  "
+    }
+  },
+  "Tennessee_Warbler_0034_174854.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "1. Bird\n2. Banana peel\n3. Tree bark\n4. Wings\n5. Tail feathers\n6. Eye\n7. Beak\n8. Feet\n9. Background foliage"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.118079277575342\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.02091035436049\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.740661697844093\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.759639639783682\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.390137681067284\n  }\n]\n",
+      "output": "bird  \nleaves  \ntree bark  \nfeathers  \neye  \nbeak  \nfoot  \nclaw"
+    }
+  },
+  "Mockingbird_0059_82126.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nleaves\nberries\ntree\nbackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.413909893596422\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.4875705718719\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.048352288223626\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.491233627110635\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.835112820059663\n  }\n]\n",
+      "output": "bird  \nleaves  \nberries  \nsky  "
+    }
+  },
+  "Red_Faced_Cormorant_0053_796331.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird\nBeak\nEye\nFeathers\nBody\nWing\nTail\nRocks\nWhite object\nSky"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.788230373144634\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.051024896031244\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.585821273059251\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.811033135578883\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.151472809822572\n  }\n]\n",
+      "output": "bird\nrocks\nbeak\nfeathers\nwing\ntail\neye\near\nfoot\nsky\nwhite feathers\nblack feathers\nwater\nwaves"
+    }
+  },
+  "Mangrove_Cuckoo_0021_794602.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Eye\n- Beak\n- Feather\n- Background"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.438073219765585\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.732277808241474\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.343258139789434\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.817345497687104\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.41022432292433\n  }\n]\n",
+      "output": "bird\nbeak\neye\nfeathers\nbackground vegetation"
+    }
+  },
+  "Rose_Breasted_Grosbeak_0059_39045.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird feeder\n- Bird\n- Feathers\n- Beak\n- Eye\n- Wings\n- Tail feathers\n- Feet\n- Seeds\n- Netting\n- Perch\n- Background (green)"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.896254357084667\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.147681383913293\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.096106835433737\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.694919086457995\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.925817134965417\n  }\n]\n",
+      "output": "bird  \nfeather  \nwing  \nbeak  \neye  \nseed  \nfeeder  \nmetal"
+    }
+  },
+  "Scissor_Tailed_Flycatcher_0058_41948.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nwing  \ntail feathers  \nbeak  \neye  \nfeathers  \nbackground  \nplant  \nbuds  \ngrass  \nsky  \nlight  \nshadow  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 9.573130860806433\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.45588502196836\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.054917159993202\n  }\n]\n",
+      "output": "bird\nwing\ntail\nhead\nfeathers\nnature\ngrass\nflowers"
+    }
+  },
+  "Black_And_White_Warbler_0071_160308.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranch  \nFeathers  \nEye  \nBeak  \nLeaves  \nTail  \nWing  \nPattern  \nBackground (blue and green)  \nClaws  \nTwig"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.181491822918304\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.299323430443124\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.050702373702869\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.744585000059637\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.236112536313488\n  }\n]\n",
+      "output": "bird  \nbranch  \nleaves  "
+    }
+  },
+  "Shiny_Cowbird_0005_796873.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBranch  \nNest  \nFeathers  \nBeak  \nLegs  \nTail  \nBackground  \nSignature"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.816532917952973\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.94944482060256\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.07224617518046\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 11.411348255904958\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.945054800718738\n  }\n]\n",
+      "output": "bird\nbeak\neye\nfeather\nwing\ntail\nfoot\ntalon\nnest\nbranch\nplant\nbackground"
+    }
+  },
+  "Rose_Breasted_Grosbeak_0052_39044.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "tree leaves  \nbranch  \nbird  \ntree trunk  \nsky  \nbackground foliage"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.01155953157782\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.044523481790913\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.249274527248708\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.902781323949345\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.106445979990951\n  }\n]\n",
+      "output": "bird  \ntree branch  \nleaves  "
+    }
+  },
+  "Field_Sparrow_0118_113416.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nEye  \nFeathers  \nTail  \nLegs  \nClaws  \nBranch  \nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.186823177413848\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.240804854835226\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.843886899869192\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.707275491714483\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.558959633886609\n  }\n]\n",
+      "output": "bird  \nbranch  \nbeak  \neye  \nfeather  \nfoot  \ntalons  \nleg  \nwing"
+    }
+  },
+  "Groove_Billed_Ani_0019_1585.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nLeaves  \nBranches  \nFlowers  \nBackground foliage  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 2,\n    \"score\": 10.792485716409116\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.657501930077613\n  }\n]\n",
+      "output": "bird  \nleaves  \nbranch  \nflower  \nsky  \n"
+    }
+  },
+  "White_Pelican_0026_95832.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Pelican  \nBeak  \nFeathers  \nLegs  \nFeet  \nWater  \nMud  \nGrass  \nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.832253451040707\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.155721047405606\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.78776795934972\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 14.375351159996931\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.533067378130252\n  }\n]\n",
+      "output": "pelican\nbeak\nfeathers\nlegs\nwater\nsand\ngrass"
+    }
+  },
+  "Glaucous_Winged_Gull_0022_44733.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nEyes  \nWhite feathers  \nGray feathers  \nLegs  \nMetal railing  \nBackground building  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.088929615211102\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.10363748486577\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.082726666399072\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.101058263210057\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.768431608470843\n  }\n]\n",
+      "output": "bird\nbeak\neye\nfeather\nwing\nleg\nfoot\nbuilding\nsky"
+    }
+  },
+  "Savannah_Sparrow_0095_119670.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird\n- Branch\n- Feathers\n- Eyes\n- Beak\n- Feet\n- Left wing\n- Tail\n- Underbelly\n- Background\n- Right wing\n- Talons"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 9.217841016059392\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 9.99023027390961\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.461774587735112\n  }\n]\n",
+      "output": "bird\nbranch"
+    }
+  },
+  "Common_Yellowthroat_0093_190609.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird  \nbranch  \nleaves  \nbackground  \nsignature  \nyear  \nfeathers  \nbeak  \neye  \nlegs  \nclaws  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 11.866320293002051\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.353620936202045\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.407187653647433\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.485899047176588\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.747567173134613\n  }\n]\n",
+      "output": "bird\nbeak\nfeather\nbranch\neye\nleg\nfoot\nwing\nleaf\nbackground"
+    }
+  },
+  "Gray_Crowned_Rosy_Finch_0074_27156.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Pinecones  \n- Snow  \n- Grass  \n- Ground  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and an associated importance score.\n\nFocus especially on the content inside these boxes to ensure no detail is missed, but do not limit yourself to the boxes \u2014 examine the entire image.\n\nYour task:\n- Label **all visible objects** you see, both inside and outside the bounding boxes.\n- Do **not** include any box ID, importance score, or extra explanations \u2014 just list the object names.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.119242574702314\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.31005962799447\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.783979558398395\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.36760193757947\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.358274294369274\n  }\n]\n",
+      "output": "bird  \npinecone  \ngrass  \nsnow"
+    }
+  }
+}

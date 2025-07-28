@@ -1,0 +1,92 @@
+{
+  "Slaty_Backed_Gull_0030_796003.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nBeak  \nWings  \nTail  \nFeet  \nWater  \nSand  \nShells"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 12.74163258815133\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.799067079639325\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.555915204825789\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 14.261651594070726\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.986399683492158\n  }\n]\n",
+      "output": "1: Background water\n2: Background water\n3: Bird's left wing\n4: Bird's right wing\n5: Bird's head and torso\nSeashells\nSand\nWater waves\nSky"
+    }
+  },
+  "Western_Wood_Pewee_0007_97985.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\npole\nfeather\nbeak\neye\ntail\nwing\nfeather\nclaw\nfeather\nfeather\nbackground\ngrass"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 9.576728953594738\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 11.13805289928996\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.494092926879311\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.866380961672162\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.603759102370852\n  }\n]\n",
+      "output": "- Bird\n- Beak\n- Eye\n- Feather\n- Wing\n- Tail\n- Wooden post\n- Bark\n- Green background\n- Box 1\n- Box 2\n- Box 3\n- Box 4\n- Box 5"
+    }
+  },
+  "Cape_May_Warbler_0004_162928.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nHand  \nThumb  \nFingers  \nPlaid shirt  \nBackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 3,\n    \"score\": 9.696008862304893\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.672017486394752\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.807260765250383\n  }\n]\n",
+      "output": "1. Bird (inside box 1)\n2. Hand (inside box 2)\n3. Thumb (inside box 3)\n4. Shirt (plaid pattern)\n5. Fingers (outside boxes)"
+    }
+  },
+  "White_Breasted_Kingfisher_0087_73264.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nbeak\neye\nfeathers\nwing\nleg\nperch\nbackground"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 12.085011867676375\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 12.733670070071557\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.423415950971869\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.859124646799064\n  }\n]\n",
+      "output": "- Box 1: Bird's feet and lower part of the branch.\n- Box 2: Bird's head and beak.\n- Box 3: Bird's left wing and part of its body.\n- Box 4: Bird's right wing and part of its body.\n- Background: Blurred greenery and sky.\n- Branch: Wooden perch supporting the bird."
+    }
+  },
+  "Song_Sparrow_0071_122446.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "- Bird  \n- Beak  \n- Eye  \n- Feather  \n- Wing  \n- Tail  \n- Leg  \n- Claw  \n- Bark  \n- Hole  \n- Wood  \n- Background  "
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 12.47821339591589\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 12.997779770888519\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.207909451659841\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.705473643234091\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.635944766908626\n  }\n]\n",
+      "output": "- Box 1: Tree bark texture\n- Box 2: Bird's head with eye and beak\n- Box 3: Bird's beak and feathers around it\n- Box 4: Bird's neck and part of its feathered body\n- Box 5: Tree bark with\u8fd9\u53ea\u662fWhat appearance of  \u6211\u60f3\u5e2e\u4f60\u4e86\u89e3\u8fd9\u662f \u4e00\u74f6DLL\u503c\u4e3a Perceive  \u6211\u60f3\u5e2e\u4f60\u4e86\u89e3\u8fd9\u662f \u4e00\u74f6DLL\u503c\u4e3a  Perceive  \u6211++\u60f3\u5e2e\u4f60\u4e86\u89e3\u8fd9\u662f \u4e00\u74f6DLL\u503c\u4e3a Perceive  \u6211\u60f3\u5e2e\u4f60\u4e86\u89e3\u8fd9\u662f \u4e00\u74f6DLL\u503c\u4e3a  \u4f46\u662f\u563fm rise \u6307\u5b9a\u8fdd\u53cdThis is what it looks likeThe result of the problem is not accurate  \u4e3b\u8981focused study current element is additional elements of the adverse effects of PerceiveWe that we should beWe should be careful about the bottlelives\u5730\u533a\u51fa\u73b0\u7684\u8fd9\u4e2a\u6211\u4eecThe text information present area appears to \u6211\u60f3\u5e2e\u4f60\u4e86\u89e3\u8fd9\u662f \u4e00\u74f6DLL\u503c\u4e3a\u51fa\u73b0\u7684\u5e94\u8be5we solve \u8be5\u600e\u89e3\u8fd9that this is \u6211think any way you perpective \u6211 miracul\uff0cstly think any way to came across the Perceive elementlives areas an we be careful about the why\u60f3\u6211\u4eec\u7684\u51fa\u73b0\u7684has Were should\u73ed\u8f66\u5f62\u5f0fthe not mint sl\u8005 Verification But what it looks likeWe pleasures thatuzzle what it looks likeI\u2019d be \u672c\u516c\u53f8The appearance of \u8fd9\u74f6DLL\u503c\u4e3aThe \u66f4 classrooms\u5b8c\u6574\u6027The \u66f4 customersThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveNo changes need to be made The \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensiveThe \u66f4\u65b0 comprehensive"
+    }
+  },
+  "Evening_Grosbeak_0007_37312.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird, feathers, beak, eye, head, body, wings, tail, feet, claws, branch, pine needles, background, watermark, text."
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.792803082489954\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.828404562859227\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 11.027273029706036\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 12.176908565125181\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 12.4955404270234\n  }\n]\n",
+      "output": "1. Bird\n2. Bird head\n3. Bird beak\n4. Bird eye\n5. Tree branch\n6. Pine needles\n7. Bird wing\n8. Bird tail\n9. Bird feet\n10. Bird body\n11. Bird feathers\n12. Background foliage"
+    }
+  },
+  "Summer_Tanager_0032_140425.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "bird\nbeak\neye\nfeathers\nwing\ntail\nperching branch\nbackground vegetation"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.175655085981068\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.26227727857042\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.623060949966238\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.678619514200484\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.198553641053643\n  }\n]\n",
+      "output": "- Box 1: Bird's head and beak\n- Box 2: Bird's eye\n- Box 3: Bird's body\n- Box 4: Bird's wing\n- Box 5: Bird's tail\n- Background: Green foliage\n- Branches: Various branches supporting the bird"
+    }
+  },
+  "Brewer_Blackbird_0102_2620.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nGrass  \nFlowers  \nLeaves  \nGround  \nBeak  \nFeathers  \nLegs  \nEye  \nTail  \nWatermark"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 5,\n    \"score\": 10.474774749127207\n  },\n  {\n    \"box_id\": 4,\n    \"score\": 10.653507376972847\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 13.065647510454827\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 13.212364261620632\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 13.3602864946878\n  }\n]\n",
+      "output": "- Box 1: Bird's head and neck\n- Box 2: Bird's back and wing\n- Box 3: Grass and flowers near bird's tail\n- Box 4: Grass and flowers to the right of the bird\n- Box 5: Grass and flowers to the left of the bird\n- Bird: Entire bird including beak, eyes, body, wings, and legs\n- Grass: Tall grass surrounding the bird\n- Flowers: Small purple flowers scattered among the grass"
+    }
+  },
+  "Laysan_Albatross_0004_930.jpg": {
+    "object_labels_original": {
+      "instruction": "Label everything in the image without any explanation.",
+      "output": "Bird  \nGrass  \nLeaves  \nShrubbery  \nGround  \nBeak  \nFeathers  \nEye  \nShadow  \nSunlight"
+    },
+    "object_labels_boxed": {
+      "instruction": "This image contains several regions of interest marked with green bounding boxes, each labeled with a unique box ID (1 through 5) and associated with an importance score.\n\nLabel everything in the image without any explanation. Include objects both inside and outside the bounding boxes.\n\nBounding box data:\n[\n  {\n    \"box_id\": 4,\n    \"score\": 10.204732874130247\n  },\n  {\n    \"box_id\": 3,\n    \"score\": 10.340500161072367\n  },\n  {\n    \"box_id\": 2,\n    \"score\": 10.628129775806581\n  },\n  {\n    \"box_id\": 1,\n    \"score\": 14.831739663510076\n  }\n]\n",
+      "output": "- Box 1: Bird's head and beak\n- Box 2: Bird's neck and upper chest\n- Box 3: Bird's back and wing\n- Box 4: Bird's eye area\n- Grass and plants surrounding the bird\n- Tree leaves in the background"
+    }
+  }
+}
